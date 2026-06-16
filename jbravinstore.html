@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JBRAVINSTORE</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" 
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- BANNER -->
+<div class="banner">
+
+<div class="banner-text">
+
+<div class="logo">
+🎮 JBRAVINSTORE
+</div>
+
+<h1>
+Jual, Beli & Rental<br>
+<span>Akun Game Premium</span>
+</h1>
+
+<p>
+Pusat akun gaming terpercaya Indonesia
+</p>
+
+</div>
+
+<div class="banner-img">
+<img src="assets/karakter.png" alt="karakter">
+</div>
+
+</div>
+
+
+<!-- MENU UTAMA -->
+
+<div class="menu">
+
+<a href="produk.html" class="box">
+<i class="fa-solid fa-cart-shopping"></i>
+<h3>Stok Akun</h3>
+</a>
+
+
+<a href="https://wa.me/6285894266605" class="box">
+<i class="fa-brands fa-whatsapp"></i>
+<h3>Nomor Resmi</h3>
+</a>
+
+
+<a href="https://wa.me/6285894266605" class="box">
+<i class="fa-solid fa-user-plus"></i>
+<h3>Jual Akun</h3>
+</a>
+
+</div>
+
+
+<!-- KATEGORI GAME -->
+
+<h2 class="judul">
+Game Populer
+</h2>
+
+
+<div class="kategori">
+
+<div class="game">
+🔥 Free Fire
+</div>
+
+
+<div class="game">
+⚡ MLBB
+</div>
+
+
+<div class="game">
+⚽ eFootball
+</div>
+
+
+<div class="game">
+🎮 PUBG Mobile
+</div>
+
+
+</div>
+
+
+</div>
+
+
+<!-- NAVIGASI BAWAH -->
+
+<div class="navbar">
+
+<a href="#" class="active">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Beranda</span>
+
+</a>
+
+
+<a href="produk.html">
+
+<i class="fa-solid fa-box"></i>
+
+<span>Produk</span>
+
+</a>
+
+
+<a href="https://wa.me/6285894266605">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+<span>Admin</span>
+
+</a>
+
+
+<a href="#">
+
+<i class="fa-solid fa-user"></i>
+
+<span>Profil</span>
+
+</a>
+
+
+</div>
+
+
+</body>
+</html>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#0b1220;
+    color:white;
+    padding-bottom:80px;
+}
+
+
+/* CONTAINER */
+.container{
+    width:100%;
+    padding:15px;
+}
+
+
+/* BANNER */
+.banner{
+    background:linear-gradient(135deg,#0066ff,#4d7cff);
+    border-radius:20px;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+.logo{
+    background:#ffffff30;
+    width:max-content;
+    padding:7px 15px;
+    border-radius:20px;
+    font-size:13px;
+    margin-bottom:10px;
+}
+
+.banner h1{
+    font-size:25px;
+    line-height:35px;
+}
+
+.banner h1 span{
+    color:#d9e6ff;
+}
+
+.banner p{
+    font-size:14px;
+    margin-top:8px;
+}
+
+.banner-img img{
+    width:120px;
+}
+
+
+/* MENU */
+.menu{
+    margin-top:20px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+}
+
+.box{
+    background:#1a2236;
+    text-decoration:none;
+    color:white;
+    text-align:center;
+    padding:18px 10px;
+    border-radius:18px;
+    transition:0.3s;
+}
+
+.box:hover{
+    background:#0066ff;
+    transform:translateY(-5px);
+}
+
+.box i{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.box h3{
+    font-size:14px;
+}
+
+
+/* JUDUL */
+.judul{
+    margin-top:25px;
+    margin-bottom:15px;
+    font-size:20px;
+}
+
+
+/* KATEGORI */
+.kategori{
+    display:flex;
+    gap:10px;
+    overflow-x:auto;
+}
+
+.kategori::-webkit-scrollbar{
+    display:none;
+}
+
+.game{
+    min-width:110px;
+    background:#1a2236;
+    padding:12px;
+    border-radius:15px;
+    text-align:center;
+    font-size:14px;
+}
+
+
+/* PRODUK CARD */
+.produk{
+    margin-top:15px;
+    background:#1a2236;
+    border-radius:18px;
+    overflow:hidden;
+}
+
+.produk img{
+    width:100%;
+    height:170px;
+    object-fit:cover;
+}
+
+.info{
+    padding:15px;
+}
+
+.info h3{
+    font-size:18px;
+}
+
+.harga{
+    color:#4da6ff;
+    font-size:20px;
+    font-weight:bold;
+    margin:8px 0;
+}
+
+.deskripsi{
+    color:#cccccc;
+    font-size:13px;
+}
+
+
+/* TOMBOL */
+.btn{
+    display:block;
+    width:100%;
+    background:#0066ff;
+    color:white;
+    text-decoration:none;
+    text-align:center;
+    padding:13px;
+    border-radius:15px;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#0052cc;
+}
+
+
+/* NAVBAR BAWAH */
+.navbar{
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:100%;
+    background:#151c2d;
+    display:flex;
+    justify-content:space-around;
+    padding:12px 0;
+    box-shadow:0 -3px 15px rgba(0,0,0,0.5);
+}
+
+.navbar a{
+    color:#9ea8c7;
+    text-decoration:none;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    font-size:13px;
+}
+
+.navbar a i{
+    font-size:20px;
+    margin-bottom:4px;
+}
+
+.navbar .active{
+    color:#0066ff;
+}
+
+
+/* RESPONSIVE HP */
+@media(max-width:500px){
+
+.banner{
+    flex-direction:column;
+    text-align:center;
+}
+
+.banner-img img{
+    margin-top:15px;
+    width:100px;
+}
+
+.banner h1{
+    font-size:22px;
+}
+
+.box h3{
+    font-size:12px;
+}
+
+}
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Stok Akun - JBRAVINSTORE</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HEADER -->
+<h2 class="judul">
+📦 Stok Akun JBRAVINSTORE
+</h2>
+
+
+<!-- PRODUK 1 -->
+<div class="produk">
+
+<img src="assets/produk/foto1.jpg" alt="Akun Free Fire">
+
+<div class="info">
+
+<h3>AKUN FREE FIRE SULTAN</h3>
+
+<p class="harga">
+Rp 500.000
+</p>
+
+<p class="deskripsi">
+✔ Level tinggi<br>
+✔ Banyak skin langka<br>
+✔ Bundle premium<br>
+✔ Aman & bergaransi
+</p>
+
+
+<a href="detail.html" class="btn">
+Lihat Detail
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- PRODUK 2 -->
+
+<div class="produk">
+
+<img src="assets/produk/foto2.jpg" alt="Akun MLBB">
+
+<div class="info">
+
+<h3>AKUN MOBILE LEGENDS SULTAN</h3>
+
+<p class="harga">
+Rp 750.000
+</p>
+
+
+<p class="deskripsi">
+✔ Banyak hero<br>
+✔ Banyak skin epic<br>
+✔ Rank tinggi<br>
+✔ Aman & bergaransi
+</p>
+
+
+<a href="detail.html" class="btn">
+Lihat Detail
+</a>
+
+
+</div>
+
+</div>
+
+
+
+<!-- PRODUK 3 -->
+
+<div class="produk">
+
+<img src="assets/produk/foto3.jpg" alt="Akun eFootball">
+
+
+<div class="info">
+
+<h3>AKUN eFOOTBALL PREMIUM</h3>
+
+
+<p class="harga">
+Rp 350.000
+</p>
+
+
+<p class="deskripsi">
+
+✔ Banyak pemain epic<br>
+✔ Coin tersedia<br>
+✔ Squad kuat<br>
+✔ Login aman
+
+</p>
+
+
+<a href="detail.html" class="btn">
+
+Lihat Detail
+
+</a>
+
+
+</div>
+
+</div>
+
+
+
+<!-- TOMBOL KEMBALI -->
+
+<a href="index.html" class="btn">
+
+<i class="fa-solid fa-arrow-left"></i>
+ Kembali ke Beranda
+
+</a>
+
+
+</div>
+
+
+
+<!-- NAVBAR BAWAH -->
+
+<div class="navbar">
+
+
+<a href="index.html">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Beranda</span>
+
+</a>
+
+
+
+<a href="#" class="active">
+
+<i class="fa-solid fa-box"></i>
+
+<span>Produk</span>
+
+</a>
+
+
+
+<a href="https://wa.me/6285894266605">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+<span>Admin</span>
+
+</a>
+
+
+
+<a href="#">
+
+<i class="fa-solid fa-user"></i>
+
+<span>Profil</span>
+
+</a>
+
+
+</div>
+
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Detail Produk - JBRAVINSTORE</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- GALERI FOTO AKUN -->
+
+<h2 class="judul">
+🎮 Detail Akun JBRAVINSTORE
+</h2>
+
+
+<div class="galeri">
+
+<img src="assets/produk/foto1.jpg" alt="Foto Akun 1">
+<img src="assets/produk/foto2.jpg" alt="Foto Akun 2">
+<img src="assets/produk/foto3.jpg" alt="Foto Akun 3">
+<img src="assets/produk/foto4.jpg" alt="Foto Akun 4">
+<img src="assets/produk/foto5.jpg" alt="Foto Akun 5">
+<img src="assets/produk/foto6.jpg" alt="Foto Akun 6">
+<img src="assets/produk/foto7.jpg" alt="Foto Akun 7">
+<img src="assets/produk/foto8.jpg" alt="Foto Akun 8">
+<img src="assets/produk/foto9.jpg" alt="Foto Akun 9">
+<img src="assets/produk/foto10.jpg" alt="Foto Akun 10">
+<img src="assets/produk/foto11.jpg" alt="Foto Akun 11">
+<img src="assets/produk/foto12.jpg" alt="Foto Akun 12">
+<img src="assets/produk/foto13.jpg" alt="Foto Akun 13">
+<img src="assets/produk/foto14.jpg" alt="Foto Akun 14">
+<img src="assets/produk/foto15.jpg" alt="Foto Akun 15">
+
+</div>
+
+
+<!-- INFORMASI AKUN -->
+
+<div class="produk">
+
+<div class="info">
+
+<h2>
+AKUN FREE FIRE SULTAN
+</h2>
+
+<p class="harga">
+Rp 500.000
+</p>
+
+
+<p class="deskripsi">
+
+⭐ Login Aman<br>
+⭐ Akun Full Akses<br>
+⭐ Banyak Skin Langka<br>
+⭐ Bundle Premium<br>
+⭐ Emote Lengkap<br>
+⭐ Rank Tinggi<br>
+⭐ Diamond Tersedia<br>
+⭐ Bisa Ganti Data<br>
+⭐ Garansi Sesuai Ketentuan JBRAVINSTORE
+
+</p>
+
+
+<!-- TOMBOL BELI -->
+
+<a href="https://wa.me/6285894266605" 
+class="btn">
+
+<i class="fa-brands fa-whatsapp"></i>
+ BELI SEKARANG
+
+</a>
+
+
+<a href="produk.html" class="btn">
+
+<i class="fa-solid fa-arrow-left"></i>
+ KEMBALI KE PRODUK
+
+</a>
+
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+<!-- NAVBAR BAWAH -->
+
+<div class="navbar">
+
+
+<a href="index.html">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Beranda</span>
+
+</a>
+
+
+<a href="produk.html" class="active">
+
+<i class="fa-solid fa-box"></i>
+
+<span>Produk</span>
+
+</a>
+
+
+<a href="https://wa.me/6285894266605">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+<span>Admin</span>
+
+</a>
+
+
+<a href="#">
+
+<i class="fa-solid fa-user"></i>
+
+<span>Profil</span>
+
+</a>
+
+
+</div>
+
+
+</body>
+</html>
+/* ============================= */
+/* GALERI FOTO DETAIL PRODUK */
+/* ============================= */
+
+.galeri {
+    display: flex;
+    overflow-x: auto;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 5px;
+}
+
+.galeri::-webkit-scrollbar {
+    height: 5px;
+}
+
+.galeri::-webkit-scrollbar-thumb {
+    background: #0066ff;
+    border-radius: 10px;
+}
+
+.galeri img {
+    width: 260px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 15px;
+    flex-shrink: 0;
+    border: 2px solid #1a2236;
+    transition: 0.3s;
+}
+
+.galeri img:hover {
+    transform: scale(1.05);
+    border-color: #0066ff;
+}
+
+
+/* ============================= */
+/* EFEK CARD PRODUK PREMIUM */
+/* ============================= */
+
+.produk {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.35);
+    transition: 0.3s;
+}
+
+.produk:hover {
+    transform: translateY(-5px);
+}
+
+
+/* ============================= */
+/* EFEK TOMBOL PREMIUM */
+/* ============================= */
+
+.btn {
+    box-shadow: 0 4px 15px rgba(0,102,255,0.4);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+
+/* ============================= */
+/* EFEK MENU HOME */
+/* ============================= */
+
+.box {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.35);
+}
+
+.box:hover {
+    box-shadow: 0 8px 20px rgba(0,102,255,0.5);
+}
+
+
+/* ============================= */
+/* PROFIL (OPSIONAL) */
+/* ============================= */
+
+.profile-card {
+    background: #1a2236;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.profile-card img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid #0066ff;
+    object-fit: cover;
+}
+
+.profile-card h3 {
+    margin-top: 10px;
+    color: #ffffff;
+}
+
+.profile-card p {
+    color: #b7c0d9;
+    font-size: 14px;
+}
+
+
+/* ============================= */
+/* RESPONSIVE TAMBAHAN HP */
+/* ============================= */
+
+@media (max-width: 500px) {
+
+    .galeri img {
+        width: 220px;
+        height: 140px;
+    }
+
+    .navbar span {
+        font-size: 11px;
+    }
+
+    .navbar i {
+        font-size: 18px;
+    }
+
+}
